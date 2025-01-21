@@ -1,5 +1,3 @@
-# Colors
-
 Crosswind includes the default Tailwind CSS color palette out-of-the-box which is a great starting point if you don't have your own specific branding in mind. These colors can be used in various locations throughout Crosswind, such as background colors, text colors, and border colors. The following overview shows all of the out-of-the-box colors you have access to.
 
 |Color|50|100|200|300|400|500|600|700|800|900|950|

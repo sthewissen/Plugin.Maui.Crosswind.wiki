@@ -8,10 +8,10 @@ No more adding silly class names like `list-inner-wrapper` just to be able to st
 
 Crosswind supports the following broad categories when it comes to styling:
 
-- [Colors](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Colors)
-- [Flexbox](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Flexbox)
-- [Sizing](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Sizing)
-- [Spacing](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Spacing)
-- [Transforms](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Transforms)
-- [Typography](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Typography)
-- [Visibility](https://github.com/sthewissen/Plugin.Maui.Crosswind/tree/main#Visibility)
+- [Colors](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Colors)
+- [Flexbox](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Flexbox)
+- [Sizing](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Sizing)
+- [Spacing](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Spacing)
+- [Transforms](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Transforms)
+- [Typography](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Typography)
+- [Visibility](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Visibility)

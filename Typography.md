@@ -1,4 +1,4 @@
-## Font attribute classe
+## Font attribute classes
 Add styles like italics to text.
 
 | Class           | Effect                          |

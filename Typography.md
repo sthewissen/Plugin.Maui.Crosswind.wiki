@@ -80,7 +80,7 @@ Fine-tunes the spacing between characters in your text.
 | `tracking-wider`   | Sets letter spacing to `0.5`.    |
 | `tracking-widest`  | Sets letter spacing to `1.0`.    |
 
-## Control Compatibility
+## Control compatibility
 In a XAML-based framework like .NET MAUI, each control has a well-defined set of properties, which can limit the direct application of shared styles across multiple control types. Unlike HTML, where elements can often inherit styles flexibly, XAML requires a more structured approach due to its reliance on specific `TargetType` bindings. Due to the usage of StyleClass, applying a class to a control will never lead to a runtime exception, but it will just fail silently. This section provides a comprehensive compatibility table outlining which typography classes used in Crosswind are supported by the various controls that exist in .NET MAUI.
 
 |            | `Button` | `Label` | `InputView`* | `Picker`<br/>`DatePicker`<br/>`TimePicker` | `RadioButton` |

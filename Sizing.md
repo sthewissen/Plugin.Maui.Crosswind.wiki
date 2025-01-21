@@ -1,6 +1,6 @@
 Use these classes to control the height and width of elements in .NET MAUI.
 
-### Size classes
+## Size classes
 Define both height and width with the same value for consistent sizing.  
 | **Class**   | **Effect**                              |
 |-------------|-----------------------------------------|
@@ -14,7 +14,7 @@ Define both height and width with the same value for consistent sizing.
 | `size-7`    | Sets the height and width to `28`.      |
 | `size-8`    | Sets the height and width to `32`.      |
 
-### Width classes
+## Width classes
 Adjust the width of an element.  
 | **Class**   | **Effect**                     |
 |-------------|--------------------------------|
@@ -28,7 +28,7 @@ Adjust the width of an element.
 | `w-7`       | Sets the width to `28`.        |
 | `w-8`       | Sets the width to `32`.        |
 
-### Max Width classes
+## Max width classes
 Set the maximum width of an element.  
 | **Class**     | **Effect**                            |
 |---------------|---------------------------------------|
@@ -42,7 +42,7 @@ Set the maximum width of an element.
 | `max-w-7`     | Sets the maximum width to `28`.       |
 | `max-w-8`     | Sets the maximum width to `32`.       |
 
-### Min Width classes
+## Min width classes
 Set the minimum width of an element.  
 | **Class**     | **Effect**                            |
 |---------------|---------------------------------------|
@@ -56,7 +56,7 @@ Set the minimum width of an element.
 | `min-w-7`     | Sets the minimum width to `28`.       |
 | `min-w-8`     | Sets the minimum width to `32`.       |
 
-### Height classes
+## Height classes
 Adjust the height of an element.  
 | **Class**   | **Effect**                     |
 |-------------|--------------------------------|
@@ -70,7 +70,7 @@ Adjust the height of an element.
 | `h-7`       | Sets the height to `28`.       |
 | `h-8`       | Sets the height to `32`.       |
 
-### Max Height classes
+## Max height classes
 Set the maximum height of an element.  
 | **Class**     | **Effect**                            |
 |---------------|---------------------------------------|
@@ -84,7 +84,7 @@ Set the maximum height of an element.
 | `max-h-7`     | Sets the maximum height to `28`.      |
 | `max-h-8`     | Sets the maximum height to `32`.      |
 
-### Min Height classes
+## Min height classes
 Set the minimum height of an element.  
 | **Class**     | **Effect**                            |
 |---------------|---------------------------------------|

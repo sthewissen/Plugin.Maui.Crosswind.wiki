@@ -15,3 +15,6 @@ Crosswind supports the following broad categories when it comes to styling:
 - [Transforms](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Transforms)
 - [Typography](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Typography)
 - [Visibility](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Visibility)
+
+## Custom configuration
+Crosswind allows you to customize every aspect of its configuration, from spacing and sizing to colors and fonts. With its flexible API, you can override defaults, add new values, or define entirely custom palettes. Learn more about custom configuration in the [extended documentation](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Configuration).

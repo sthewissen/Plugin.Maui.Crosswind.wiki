@@ -21,22 +21,59 @@ var options = new CrosswindOptionsBuilder()
     .AddColors(colors =>
     {
         colors.AddCustom("primary", "#3498db");
-        colors.AddPalette("secondary", palette =>
+        colors.AddPalette("tahiti", palette =>
         {
-            palette[100] = "#f0f9ff";
-            palette[200] = "#e0f2fe";
-        });
+           palette.AddShade(100, "#cffafe");
+           palette.AddShade(200, "#a5f3fc");
+           palette.AddShade(300, "#67e8f9");
+           palette.AddShade(400, "#22d3ee");
+           palette.AddShade(500, "#06b6d4");
+           palette.AddShade(600, "#0891b2");
+           palette.AddShade(700, "#0e7490");
+           palette.AddShade(800, "#155e75");
+           palette.AddShade(900, "#164e63");
+       });
     })
     .Build(); // Validate and build the options
 ```
 
 ### Spacing
+Spacing options define margin and padding classes, like `p-<number>`, using a default 4-point grid system. By default, `<number>` ranges from 1 to 8, each representing multiples of 4. You can override these defaults with new values or expand the range by adding additional values as needed.
+
+```csharp
+var options = new CrosswindOptionsBuilder()
+    .AddSpacing(spacing =>
+    {
+        spacing.AddCustom("1", 5);  // Overrides the default spacing value of 4 for '1' with 5
+        spacing.AddCustom("9", 36);  // Adds a new custom spacing value of 36 for '9'
+    })
+    .Build();
+```
+
+**Note:** _When you add custom values that are not part of the defaults, Crosswind automatically generates corresponding CSS classes for them, following the same naming conventions outlined [in the spacing documentation](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Spacing). This ensures your custom configurations integrate seamlessly with the existing class structure._
 
 ### Sizing
 
+Sizing options define variousclasses, like `text-<size>`, to provide consistent scaling. By default, <size> includes predefined options like `xs`, `sm`, `md`, `lg`, `xl`, and beyond (up to `6xl`), each representing specific dp values. You can override these defaults with custom sizes or expand the set by adding additional size options to fit your design needs.
+
+```csharp
+var options = new CrosswindOptionsBuilder()
+    .AddSizing(sizing =>
+    {
+        sizing.AddCustom("xl", 78);  // Overrides the default spacing value of 'xl' with 78
+        sizing.AddCustom("2xs", 4);  // Adds a new custom spacing value of 4 for '2xs'
+    })
+    .Build();
+```
+**Note:** _When you add custom values that are not part of the defaults, Crosswind automatically generates corresponding CSS classes for them, following the same naming conventions outlined [in the sizing documentation](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Sizing). This ensures your custom configurations integrate seamlessly with the existing class structure._
+
 ### Fonts
 
+// TODO
+
 ### Colors
+
+// TODO
 
 ## Validation
 Crosswind performs validation when you call the `Build()` method. This ensures:

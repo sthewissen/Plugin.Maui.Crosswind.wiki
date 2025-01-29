@@ -65,7 +65,13 @@ var options = new CrosswindOptionsBuilder()
     })
     .Build();
 ```
-**Note:** _When you add custom values that are not part of the defaults, Crosswind automatically generates corresponding CSS classes for them, following the same naming conventions outlined [in the sizing documentation](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Sizing). This ensures your custom configurations integrate seamlessly with the existing class structure._
+
+This would result in the following CSS being generated:
+
+```css
+.text-xl { font-size: 78; }
+.text-2xs { font-size: 4; }
+```
 
 ### Fonts
 

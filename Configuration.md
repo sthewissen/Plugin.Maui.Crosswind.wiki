@@ -50,11 +50,40 @@ var options = new CrosswindOptionsBuilder()
     .Build();
 ```
 
-**Note:** _When you add custom values that are not part of the defaults, Crosswind automatically generates corresponding CSS classes for them, following the same naming conventions outlined [in the spacing documentation](https://github.com/sthewissen/Plugin.Maui.Crosswind/wiki/Spacing). This ensures your custom configurations integrate seamlessly with the existing class structure._
+This would result in the following CSS being generated:
+
+```css
+.p-9 { padding: 36; }
+.py-9 { padding-top: 36; padding-bottom: 36; }
+.pt-9 { padding-top: 36; }
+.pb-9 { padding-bottom: 36; }
+.px-9 { padding-left: 36; padding-right: 36; }
+.pl-9 { padding-left: 36; }
+.pr-9 { padding-right: 36; }
+.m-9 { margin: 36; }
+.my-9 { margin-top: 36; margin-bottom: 36; }
+.mt-9 { margin-top: 36; }
+.mb-9 { margin-bottom: 36; }
+.mx-9 { margin-left: 36; margin-right: 36; }
+.ml-9 { margin-left: 36; }
+.mr-9 { margin-right: 36; }
+.size-9 { width: 36; height: 36; }
+.w-9 { width: 36; }
+.h-9 { height: 36; }
+.max-w-9 { max-width: 36; }
+.min-w-9 { min-width: 36; }
+.max-h-9 { max-height: 36; }
+.min-h-9 { min-height: 36; }
+.gap-9 { column-gap: 0; row-gap: 0; }
+.gap-x-9 { row-gap: 0; }
+.gap-y-9 { column-gap: 0; }
+
+/* Additional spacing options follow the same pattern */
+```
 
 ### Sizing
 
-Sizing options define variousclasses, like `text-<size>`, to provide consistent scaling. By default, <size> includes predefined options like `xs`, `sm`, `md`, `lg`, `xl`, and beyond (up to `6xl`), each representing specific dp values. You can override these defaults with custom sizes or expand the set by adding additional size options to fit your design needs.
+Sizing options define various classes, like `text-<size>`, to provide consistent scaling. By default, <size> includes predefined options like `xs`, `sm`, `md`, `lg`, `xl`, and beyond (up to `6xl`), each representing specific dp values. You can override these defaults with custom sizes or expand the set by adding additional size options to fit your design needs.
 
 ```csharp
 var options = new CrosswindOptionsBuilder()

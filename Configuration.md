@@ -69,11 +69,64 @@ var options = new CrosswindOptionsBuilder()
 
 ### Fonts
 
-// TODO
+Crosswind allows you to define custom font families to ensure consistent typography across your project. By default, it includes `sans-serif`, `serif`, and `monospace` families, but you can override or extend these as needed.
+
+```csharp
+var options = new CrosswindOptionsBuilder()
+    .AddFonts(fonts =>
+    {
+        fonts.AddCustom("sans-serif", "Inter"); // Override
+        fonts.AddCustom("custom", "Merriweather"); // New value
+    })
+    .Build();
+```
+
+This would result in the following CSS being generated:
+
+```css
+.font-sans-serif { font-family: 'Inter'; }
+.font-custom{ font-family: 'Merriweather'; }
+```
 
 ### Colors
 
-// TODO
+Crosswind allows you to define custom colors, either as standalone values or as part of a structured color palette. This enables you to maintain a consistent design system while allowing full customization of colors.
+
+```csharp
+var options = new CrosswindOptionsBuilder()
+    .AddColors(colors =>
+    {
+        colors.AddCustom("brand-primary", "#1E40AF"); // Single color
+        colors.AddPalette("tahiti", palette =>
+        {
+            palette.AddShade(100, "#cffafe");
+            palette.AddShade(200, "#a5f3fc");
+            palette.AddShade(300, "#67e8f9");
+            palette.AddShade(400, "#22d3ee");
+            palette.AddShade(500, "#06b6d4");
+            palette.AddShade(600, "#0891b2");
+            palette.AddShade(700, "#0e7490");
+            palette.AddShade(800, "#155e75");
+            palette.AddShade(900, "#164e63");
+        });
+    })
+    .Build();
+```
+
+This would result in the following CSS being generated:
+
+```css
+.bg-brand-primary { background-color: #1E40AF; }
+.text-brand-primary { color: #1E40AF; }
+
+.bg-tahiti-100 { background-color: #cffafe; }
+.text-tahiti-100 { color: #cffafe; }
+
+.bg-tahiti-200 { background-color: #a5f3fc; }
+.text-tahiti-200 { color: #a5f3fc; }
+
+/* Additional shades follow the same pattern */
+```
 
 ## Validation
 Crosswind performs validation when you call the `Build()` method. This ensures:

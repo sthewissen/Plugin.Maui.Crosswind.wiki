@@ -153,12 +153,15 @@ This would result in the following CSS being generated:
 ```css
 .bg-brand-primary { background-color: #1E40AF; }
 .text-brand-primary { color: #1E40AF; }
+.border-brand-primary { border-color: #1E40AF; }
 
 .bg-tahiti-100 { background-color: #cffafe; }
 .text-tahiti-100 { color: #cffafe; }
+.border-tahiti-100 { border-color: #cffafe; }
 
 .bg-tahiti-200 { background-color: #a5f3fc; }
 .text-tahiti-200 { color: #a5f3fc; }
+.border-tahiti-200 { border-color: #a5f3fc; }
 
 /* Additional shades follow the same pattern */
 ```

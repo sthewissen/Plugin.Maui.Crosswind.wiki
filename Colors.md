@@ -40,3 +40,12 @@ You can easily set text colors using utility classes that map to a predefined se
 ```xml
 <Label StyleClass="text-fuchsia-800" Text="This is an element with nice text colors." />
 ```
+
+## Border color classes
+In Crosswind, you can easily set border colors using utility classes that map to a predefined color. Please refer to the overview above for the supported colors. You can apply the border color classes in the `StyleClass` property of any `VisualElement` that supports borders.
+
+```xml
+<Border StyleClass="border-fuchsia-800,border">
+  <!-- Content in a fuchsia bordered control -->
+</Border>
+```

@@ -20,13 +20,13 @@ This document will be a working document on how to convert the current styles to
 | `grow-` | |
 | `shrink-` | |
 | `basis-` | |
-| `size-[value]` | |
-| `w-[value]` | |
-| `h-[value]` | |
-| `max-w-[value]` | |
-| `min-w-[value]` | |
-| `max-h-[value]` | |
-| `min-h-[value]` | |
+| `size-[value]` | `VisualElement.WidthRequest`, `VisualElement.HeightRequest` |
+| `w-[value]` | `VisualElement.WidthRequest` |
+| `h-[value]` | `VisualElement.HeightRequest` |
+| `max-w-[value]` |`VisualElement.MaximumWidthRequest` |
+| `min-w-[value]` |`VisualElement.MinimumWidthRequest` |
+| `max-h-[value]` |`VisualElement.MaximumHeightRequest` |
+| `min-h-[value]` |`VisualElement.MinimumHeightRequest` |
 | `p-[value]` | |
 | `px-[value]` | |
 | `py-[value]` | |
@@ -44,13 +44,13 @@ This document will be a working document on how to convert the current styles to
 | `gap-[value]` | |
 | `gap-x-[value]` | |
 | `gap-y-[value]` | |
-| `scale-[value]` | |
-| `scale-x-[value]` | |
-| `scale-y-[value]` | |
-| `rotate-[value]` | |
-| `translate-[value]` | |
-| `translate-x-[value]` | |
-| `translate-y-[value]` | |
+| `scale-[value]` | `VisualElement.ScaleX`, `VisualElement.ScaleY` |
+| `scale-x-[value]` | `VisualElement.ScaleX` |
+| `scale-y-[value]` | `VisualElement.ScaleY` |
+| `rotate-[value]` | `VisualElement.Rotation` |
+| `translate-[value]` | `VisualElement.TranslateX`, `VisualElement.TranslateY` |
+| `translate-x-[value]` | `VisualElement.TranslateX` |
+| `translate-y-[value]` |`VisualElement.TranslateY` |
 | `text-[alignment]` | |
 | `text-[size]` | |
 | `font-[name]` | |
@@ -58,5 +58,5 @@ This document will be a working document on how to convert the current styles to
 | `leading-[size]` | |
 | `tracking-[size]` | |
 | `italic/underline/line-through` | |
-| `hidden/block` | |
-| `opacity-[value]` | |
+| `hidden/block` | `VisualElement.IsVisible` |
+| `opacity-[value]` | `VisualElement.Opacity` |

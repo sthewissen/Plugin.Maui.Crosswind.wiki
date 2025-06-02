@@ -7,17 +7,26 @@ This document will be a working document on how to convert the current styles to
 | CSS Class | Applies to |
 |-------------|-------------------------------------------------------------|
 | `bg-[color]-[shade]` | `VisualElement.BackgroundColor` |
-| `border-[size]` | `Button.BorderColor`, `ImageButton.BorderColor`, `Border.StrokeThickness` |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
-| `` | |
+| `border-[size]` | `Button.BorderWidth`, `ImageButton.BorderWidth`, `Border.StrokeThickness` |
+| `rounded-[namedsize]` | `Border.StrokeShape`, `Button.CornerRadius`, `ImageButton.CornerRadius`, `BoxView.CornerRadius`, |
+| `border-[color]-[shade]` | `Button.BorderColor`, `ImageButton.BorderColor`, `Border.Stroke` |
+| `text-[color]-[shade]` | |
+| `flex-[type]` | |
+| `flex-[wraptype]` | |
+| `justify-[type]` | |
+| `items-[type]` | |
+| `content-[type]` | |
+| `self-` | |
+| `grow-` | |
+| `shrink-` | |
+| `basis-` | |
+| `size-[value]` | |
+| `w-[value]` | |
+| `h-[value]` | |
+| `max-w-[value]` | |
+| `min-w-[value]` | |
+| `max-h-[value]` | |
+| `min-h-[value]` | |
+| `p-[value]` | |
+| `p-[value]` | |
+| `p-[value]` | |

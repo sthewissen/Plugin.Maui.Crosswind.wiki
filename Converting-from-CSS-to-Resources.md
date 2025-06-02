@@ -4,59 +4,59 @@
 
 This document will be a working document on how to convert the current styles to Resources and what types best to target.
 
-| CSS Class | Applies to |
-|-------------|-------------------------------------------------------------|
-| `bg-[color]-[shade]` | `VisualElement.BackgroundColor` |
-| `border-[size]` | `Button.BorderWidth`, `ImageButton.BorderWidth`, `Border.StrokeThickness` |
-| `rounded-[namedsize]` | `Border.StrokeShape`, `Button.CornerRadius`, `ImageButton.CornerRadius`, `BoxView.CornerRadius`, |
-| `border-[color]-[shade]` | `Button.BorderColor`, `ImageButton.BorderColor`, `Border.Stroke` |
-| `text-[color]-[shade]` | |
-| `flex-[type]` | |
-| `flex-[wraptype]` | |
-| `justify-[type]` | |
-| `items-[type]` | |
-| `content-[type]` | |
-| `self-` | |
-| `grow-` | |
-| `shrink-` | |
-| `basis-` | |
-| `size-[value]` | `VisualElement.WidthRequest`, `VisualElement.HeightRequest` |
-| `w-[value]` | `VisualElement.WidthRequest` |
-| `h-[value]` | `VisualElement.HeightRequest` |
-| `max-w-[value]` |`VisualElement.MaximumWidthRequest` |
-| `min-w-[value]` |`VisualElement.MinimumWidthRequest` |
-| `max-h-[value]` |`VisualElement.MaximumHeightRequest` |
-| `min-h-[value]` |`VisualElement.MinimumHeightRequest` |
-| `p-[value]` | |
-| `px-[value]` | |
-| `py-[value]` | |
-| `pb-[value]` | |
-| `pl-[value]` | |
-| `pt-[value]` | |
-| `pr-[value]` | |
-| `m-[value]` | |
-| `mx-[value]` | |
-| `my-[value]` | |
-| `mb-[value]` | |
-| `ml-[value]` | |
-| `mt-[value]` | |
-| `mr-[value]` | |
-| `gap-[value]` | |
-| `gap-x-[value]` | |
-| `gap-y-[value]` | |
-| `scale-[value]` | `VisualElement.ScaleX`, `VisualElement.ScaleY` |
-| `scale-x-[value]` | `VisualElement.ScaleX` |
-| `scale-y-[value]` | `VisualElement.ScaleY` |
-| `rotate-[value]` | `VisualElement.Rotation` |
-| `translate-[value]` | `VisualElement.TranslateX`, `VisualElement.TranslateY` |
-| `translate-x-[value]` | `VisualElement.TranslateX` |
-| `translate-y-[value]` |`VisualElement.TranslateY` |
-| `text-[alignment]` | |
-| `text-[size]` | |
-| `font-[name]` | |
-| `uppercase/lowercase` | |
-| `leading-[size]` | |
-| `tracking-[size]` | |
-| `italic/underline/line-through` | |
-| `hidden/block` | `VisualElement.IsVisible` |
-| `opacity-[value]` | `VisualElement.Opacity` |
+| CSS Class | Applies to | Converted |
+|-------------|-------------------------------------------------------------|-----|
+| `bg-[color]-[shade]` | `VisualElement.BackgroundColor` | ✅ |
+| `border-[size]` | `Button.BorderWidth`, `ImageButton.BorderWidth`, `Border.StrokeThickness` | |
+| `rounded-[namedsize]` | `Border.StrokeShape`, `Button.CornerRadius`, `ImageButton.CornerRadius`, `BoxView.CornerRadius`, | |
+| `border-[color]-[shade]` | `Button.BorderColor`, `ImageButton.BorderColor`, `Border.Stroke` | |
+| `text-[color]-[shade]` | | |
+| `flex-[type]` | | |
+| `flex-[wraptype]` | | |
+| `justify-[type]` | | |
+| `items-[type]` | | |
+| `content-[type]` | | |
+| `self-` | | |
+| `grow-` | | |
+| `shrink-` | | |
+| `basis-` | | |
+| `size-[value]` | `VisualElement.WidthRequest`, `VisualElement.HeightRequest` |  |
+| `w-[value]` | `VisualElement.WidthRequest` |  |
+| `h-[value]` | `VisualElement.HeightRequest` |  |
+| `max-w-[value]` |`VisualElement.MaximumWidthRequest` | |
+| `min-w-[value]` |`VisualElement.MinimumWidthRequest` | |
+| `max-h-[value]` |`VisualElement.MaximumHeightRequest` | |
+| `min-h-[value]` |`VisualElement.MinimumHeightRequest` | |
+| `p-[value]` | | |
+| `px-[value]` | | |
+| `py-[value]` | | |
+| `pb-[value]` | | |
+| `pl-[value]` | | |
+| `pt-[value]` | | |
+| `pr-[value]` | | |
+| `m-[value]` | | |
+| `mx-[value]` | | |
+| `my-[value]` | | |
+| `mb-[value]` | | |
+| `ml-[value]` | | |
+| `mt-[value]` | | |
+| `mr-[value]` | | |
+| `gap-[value]` | | |
+| `gap-x-[value]` | | |
+| `gap-y-[value]` | | |
+| `scale-[value]` | `VisualElement.ScaleX`, `VisualElement.ScaleY` | ✅ |
+| `scale-x-[value]` | `VisualElement.ScaleX` | ✅ |
+| `scale-y-[value]` | `VisualElement.ScaleY` | ✅ |
+| `rotate-[value]` | `VisualElement.Rotation` | ✅ |
+| `translate-[value]` | `VisualElement.TranslateX`, `VisualElement.TranslateY` | ✅ |
+| `translate-x-[value]` | `VisualElement.TranslateX` | ✅ |
+| `translate-y-[value]` |`VisualElement.TranslateY` | ✅ |
+| `text-[alignment]` | | |
+| `text-[size]` | | |
+| `font-[name]` | | |
+| `uppercase/lowercase` | | |
+| `leading-[size]` | | |
+| `tracking-[size]` | | |
+| `italic/underline/line-through` | | |
+| `hidden/block` | `VisualElement.IsVisible` | ✅ |
+| `opacity-[value]` | `VisualElement.Opacity` | ✅ |

@@ -34,16 +34,16 @@ This document will be a working document on how to convert the current styles to
 | `pl-[value]` | | |
 | `pt-[value]` | | |
 | `pr-[value]` | | |
-| `m-[value]` | | |
-| `mx-[value]` | | |
-| `my-[value]` | | |
-| `mb-[value]` | | |
-| `ml-[value]` | | |
-| `mt-[value]` | | |
-| `mr-[value]` | | |
-| `gap-[value]` | | |
-| `gap-x-[value]` | | |
-| `gap-y-[value]` | | |
+| `m-[value]` | `View.Margin` | |
+| `mx-[value]` | `View.Margin` | |
+| `my-[value]` | `View.Margin` | |
+| `mb-[value]` | `View.Margin` | |
+| `ml-[value]` | `View.Margin` | |
+| `mt-[value]` | `View.Margin` | |
+| `mr-[value]` | `View.Margin` | |
+| `gap-[value]` | `HorizontalStackLayout.Spacing`, `VerticalStackLayout.Spacing`, `Grid.RowSpacing`, `Grid.ColumnSpacing` | |
+| `gap-x-[value]` | `HorizontalStackLayout.Spacing`, `Grid.ColumnSpacing` | |
+| `gap-y-[value]` | `VerticalStackLayout.Spacing`, `Grid.RowSpacing` | |
 | `scale-[value]` | `VisualElement.ScaleX`, `VisualElement.ScaleY` | ✅ |
 | `scale-x-[value]` | `VisualElement.ScaleX` | ✅ |
 | `scale-y-[value]` | `VisualElement.ScaleY` | ✅ |
@@ -57,6 +57,6 @@ This document will be a working document on how to convert the current styles to
 | `uppercase/lowercase` | | |
 | `leading-[size]` | | |
 | `tracking-[size]` | | |
-| `italic/underline/line-through` | | |
+| `italic/underline/line-through` | `Label.TextDecorations` | |
 | `hidden/block` | `VisualElement.IsVisible` | ✅ |
 | `opacity-[value]` | `VisualElement.Opacity` | ✅ |
